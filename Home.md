@@ -1,8 +1,8 @@
 基本结构
 当程序完全创建后大致是这样目录结构
-System-
-    |---core
-        |---lib  基础类库和基本函数
+System-  
+    |---core  
+        |---lib  基础类库和基本函数  
         |---plugins  基础组件库 
     |---data  数据目录，存放公用代码，例如model  和session文件等
     |---uploads 存放上传文件 
